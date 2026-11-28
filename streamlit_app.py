@@ -272,24 +272,6 @@ elif page == "Appendix B: Maps 📍":
         "of neighborhood risk."
     )
 
-    st.subheader("All Three Measures Together")
-
-    st.image(
-        "figures/maps/restaurant_neighborhood_conditions.png",
-        use_container_width=True,
-    )
-
-    st.write(
-        "Putting the three measures together provides another useful check: do restaurant inspections, "
-        "rodent failures, and 311 complaints consistently cluster in the same places?"
-    )
-
-    st.write(
-        "Visually, the answer is not especially clear. There are areas where activity overlaps, but "
-        "there is no obvious Queens-wide pattern in which all three measures consistently line up "
-        "with restaurant inspection outcomes."
-    )
-
     st.write("---")
 
     st.header("What the Maps Tell Us — and What They Don't")
