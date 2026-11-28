@@ -36,6 +36,7 @@ page = st.sidebar.selectbox(
         "5. Policy & Conclusions 💡",
         "Appendix A: Explore Datasets 🔍",
         "Appendix B: Maps 📍",
+        "Appendix C: Poster 🪧",
     ],
 )
 
@@ -706,3 +707,7 @@ elif page == "Appendix A: Explore Datasets 🔍":
             st.write(
                 "Illegal Parking remains the leading complaint category in most months, while HEAT/HOT WATER shows a strong seasonal pattern."
             )
+
+elif page == "Appendix C: Poster 🪧":
+    st.title("Appendix C: Poster 🪧")
+    st.image("figures/NYC Restaurant Inspections Poster.png")
