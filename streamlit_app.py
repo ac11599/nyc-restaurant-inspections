@@ -678,12 +678,6 @@ elif page == "Appendix B: Maps 📍":
         "we need to move beyond visual inspection and test the relationships quantitatively."
     )
 
-    st.success(
-        "### The Next Question\n\n"
-        "**If the geographic patterns are not obvious from the maps, are neighborhood conditions "
-        "still statistically related to restaurant risk?**"
-    )
-
 elif page == "Appendix C: Poster 🪧":
     st.title("Appendix C: Poster 🪧")
     st.image("figures/NYC Restaurant Inspections Poster.png")
